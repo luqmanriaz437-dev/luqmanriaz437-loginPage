@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      title: 'Lamp Login',
+      title: 'Lamp Login screen',
       debugShowCheckedModeBanner: false,
       home: LoginScreen(),
     );
